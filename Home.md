@@ -2,6 +2,12 @@ Welcome to the BrainDrain wiki!
 
 This is a general purpose agent layer for LLMs, written in python. Prompts are tuned for Llama 3.1 family
 
+Quickstart:
+
+pip install bs4
+pip install langchain
+pip install 
+
 Current goals:
 
 [y]: Make a simple dialogue setup in python
